@@ -5,8 +5,6 @@
 
   Backend, exploring frontend, security and writer
 
-  [![Telegram](https://img.shields.io/badge/Telegram-1a1a2e?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/FilenCelestac)
-
   "There is only one corner of the universe you can be certain of improving, and that's your own self." (Aldous Huxley)
 
 </div>
